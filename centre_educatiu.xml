@@ -1,0 +1,26 @@
+<!-- ?xml version="1.0" encoding="UTF-8"?> -->
+<rss version="2.0">   
+    <channel>       
+        <title>Notícias d'Educació</title>       
+        <link>https://elpais.com/educacion/</link>       
+        <description>Canvis en la educacio en aquest nou inici de curs</description>       
+        <language>ca</language>       
+        <atom:link xmlns:atom="http://www.w3.org/2005/Atom" rel="self" href="https://feeds.elpais.com/mrss-s/list/ep/site/elpais.com/section/educacion"/>       
+        <item>           
+            <title>El programa educativo para el alumnado vulnerable que eliminó Rajoy lleva ahora el éxito académico a 3.000 colegios</title>           
+            <link>https://elpais.com/educacion/2025-12-29/el-programa-educativo-para-el-alumnado-vulnerable-que-elimino-rajoy-lleva-ahora-el-exito-academico-a-3000-colegios-e-institutos.html</link>           
+            <description>"El porcentaje de estudiantes que termina la ESO aumenta siete puntos en los institutos con el plan PROA+, que también reduce la tasa de repetición y el absentismo en las escuelas."</description>           
+            <pubDate>Mon, 29 Dec 2025 04:30:00 GMT</pubDate>           
+            <category>Educació</category>           
+            <guid isPermaLink="false">unique-id-for-this-item-01</guid>       
+        </item>
+        <item>           
+            <title>Adaptabilidad, mestizaje y habilidades extracurriculares ante un futuro cambiante</title>           
+            <link>https://elpais.com/educacion/2025-12-17/adaptabilidad-mestizaje-y-habilidades-extracurriculares-ante-un-futuro-cambiante.html</link>           
+            <description>"La undécima edición de ‘EL PAÍS con tu futuro’ reúne a 2.000 estudiantes para acompañarles en la toma de decisiones sobre su formación"</description>           
+            <pubDate>Wed, 17 Dec 2025 15:45:12 GMT</pubDate>           
+            <category>Educació</category>           
+            <guid isPermaLink="false">unique-id-for-this-item-02</guid>       
+        </item>  
+    </channel> 
+</rss>
