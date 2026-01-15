@@ -12,7 +12,7 @@
             <description>"El porcentaje de estudiantes que termina la ESO aumenta siete puntos en los institutos con el plan PROA+, que también reduce la tasa de repetición y el absentismo en las escuelas."</description>           
             <pubDate>Mon, 29 Dec 2025 04:30:00 GMT</pubDate>           
             <category>Educació</category>
-            <creator>Ignacio Zafra</creator>
+            <author>IgnacioZafra@gmail.com</author>
             <guid isPermaLink="false">unique-id-for-this-item-01</guid>       
         </item>
         <item>           
@@ -21,7 +21,7 @@
             <description>"La undécima edición de ‘EL PAÍS con tu futuro’ reúne a 2.000 estudiantes para acompañarles en la toma de decisiones sobre su formación"</description>           
             <pubDate>Wed, 17 Dec 2025 15:45:12 GMT</pubDate>           
             <category>Educació</category>
-            <creator>Elena Sevillano</creator>     
+            <author>ElenaSevillano@gmail.com</author>     
             <guid isPermaLink="false">unique-id-for-this-item-02</guid>       
         </item>  
         <item>           
@@ -30,9 +30,10 @@
             <description>"13 de las 17 comunidades ofrecen terapeutas a los docentes para soportar los casos de ansiedad y estrés en las aulas"</description>           
             <pubDate>Wed, 24 Dec 2025 04:30:01 GMT</pubDate>           
             <category>Educació</category>
-            <creator>Javier Martín-Arroyo</creator>
+            <author>JavierMartín-Arroyo@gmail.com</author>
             <guid isPermaLink="false">unique-id-for-this-item-03</guid>       
         </item>  
     </channel> 
 
 </rss>
+
